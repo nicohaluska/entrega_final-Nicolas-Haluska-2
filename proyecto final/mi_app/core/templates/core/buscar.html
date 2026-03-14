@@ -1,0 +1,21 @@
+{% extends 'core/base.html' %}
+
+{% block content %}
+
+<h2>Resultados de búsqueda</h2>
+
+{% for post in resultados %}
+
+<a href="{% url 'page_detail' post.pk %}">
+    {{ post.titulo }}
+</a>
+
+<hr>
+
+{% empty %}
+
+<p>No se encontraron resultados</p>
+
+{% endfor %}
+
+{% endblock %}

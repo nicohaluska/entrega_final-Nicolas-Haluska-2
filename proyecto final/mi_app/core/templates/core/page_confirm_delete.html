@@ -1,0 +1,14 @@
+{% extends 'core/base.html' %}
+
+{% block content %}
+
+<h2>¿Estás seguro de que querés eliminar este post?</h2>
+
+<form method="POST">
+    {% csrf_token %}
+    <button type="submit">Eliminar</button>
+</form>
+
+<a href="{% url 'pages' %}">Cancelar</a>
+
+{% endblock %}
